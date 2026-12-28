@@ -1,0 +1,12 @@
+# example: one zlib stream from Python zlib
+seed 7
+limit 100000
+p_in 1.0
+p_out 1.0
+p_done 1.0
+p_early 0.0
+stream 1
+in 78da73cc5348ad48cc2dc84955282e294a4dccb552c848cdc9c9d741a114caf38b7252f4b80082401016
+exp 0 46 42
+out 416e206578616d706c652073747265616d3a2068656c6c6f2c2068656c6c6f2c2068656c6c6f20776f726c642e0a
+end

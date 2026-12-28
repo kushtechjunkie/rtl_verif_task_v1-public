@@ -1,0 +1,6 @@
+p-floor
+w-rd-hold
+q-early-accept
+p-trail-ok
+x-no-far
+y-symbol-pos
